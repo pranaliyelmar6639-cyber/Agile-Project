@@ -43,15 +43,15 @@ The system reduces manual paperwork and makes student information management eas
     
 Sr. No.	Name	Role
 
-1	Pranali	Team Leader
+1	Pranali:	Team Leader
 
-2	Samidha	Frontend Developer
+2	Samidha:	Frontend Developer
 
-3	Antara	Backend Developer
+3	Antara:	Backend Developer
 
-4	Pragati,Rutuja	Database Developer
+4	Pragati,Rutuja:	Database Developer
 
-5	Vedika	Tester
+5	Vedika:	Tester
 
 11. Project Structure
     
